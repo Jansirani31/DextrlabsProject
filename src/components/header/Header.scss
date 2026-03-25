@@ -1,0 +1,69 @@
+.ds-sticky-header {
+  @apply sticky top-0 z-[50] bg-black/5 backdrop-blur-lg;
+
+  .ds-header-container {
+    @apply relative px-3 max-md:py-4 sm:px-5 mx-auto gap-4 flex justify-between items-center max-w-screen-xl 3xl:max-w-screen-2xl;
+
+    .ds-header-logo {
+      @apply md:h-12 h-10 object-left w-fit;
+    }
+
+    .navbar-container {
+      @apply hidden md:flex items-center gap-3 max-md:text-sm lg:gap-6 py-5;
+
+      .navbar {
+        @apply flex gap-4 lg:gap-8 items-center;
+
+        .nav-items {
+          @apply text-sm;
+          font-family: "Inter", sans-serif;
+        }
+      }
+    }
+
+    .online-tag {
+      @apply flex items-center gap-2;
+
+      .live-icon-outer {
+        @apply relative h-3 w-3 rounded-full flex justify-center items-center bg-[#1CDEC233]/20 animate-pulse;
+
+        .live-icon-inner {
+          @apply h-1 w-1 rounded-full bg-[#1CDEC2] animate-pulse;
+        }
+      }
+
+      p {
+        @apply text-white;
+      }
+    }
+
+    .ds-header-decoration {
+      @apply hidden md:inline-block w-full h-0.5 absolute bottom-0 left-0 right-0 p-0;
+      background: linear-gradient(
+        90deg,
+        #08090d 0%,
+        rgba(255, 255, 255, 0.12) 50.82%,
+        #08090d 100%
+      );
+    }
+  }
+}
+
+.mobile-nav-container {
+  @apply fixed z-[100] bg-dl-primary h-screen w-full px-3 sm:px-5 py-4;
+
+  .logo-container {
+    @apply flex justify-between items-center;
+
+    .mobile-header-logo {
+      @apply h-10 object-left w-fit;
+    }
+  }
+
+  .mobile-navbar {
+    @apply flex flex-col gap-6 pt-16 pb-10 px-3;
+    // .mobile-nav-items{
+    // @apply flex flex-col gap-12;
+    // }
+  }
+}

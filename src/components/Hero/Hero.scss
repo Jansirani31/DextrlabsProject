@@ -1,0 +1,53 @@
+.dx-hero {
+  @apply relative max-w-[2500px] mx-auto min-h-screen 3xl:min-h-[950px] w-full rounded-b-[44px] overflow-clip;
+
+  .container {
+    @apply relative  max-w-screen-xl 3xl:max-w-screen-2xl mx-auto px-3 sm:px-8 pb-10 pt-16 sm:pt-20 3xl:pt-32 text-left;
+    z-index: 5;
+  }
+
+  .badge {
+    .ds-chip {
+      @apply bg-transparent backdrop-blur-md;
+    }
+    .icon {
+      @apply h-7 -ml-3 mr-1 aspect-square flex items-center justify-center rounded-full bg-dl-brand-blue;
+    }
+  }
+
+  .title {
+    @apply text-5xl md:text-7xl leading-[55px] md:leading-[85px] 3xl:text-8xl 3xl:leading-[105px] max-w-3xl 3xl:max-w-5xl font-medium;
+  }
+
+  .subtitle {
+    @apply mt-6 sm:mt-8 max-w-xl 3xl:max-w-2xl text-sm 3xl:text-xl;
+  }
+
+  .cta-row {
+    @apply mt-5 sm:mt-10 flex items-center flex-wrap justify-start w-fit gap-4 pointer-events-auto;
+  }
+
+  .feature-row {
+    @apply mt-12 flex items-center justify-start gap-7 flex-wrap;
+
+    .chip {
+      @apply inline-flex items-center gap-3  text-sm 3xl:text-base text-white;
+    }
+
+    .chip-icon {
+      @apply text-base h-8 3xl:h-10 flex justify-center items-center aspect-square rounded-md border border-white/20 backdrop-blur-lg bg-dl-primary-blue/20;
+    }
+
+    .divider {
+      @apply hidden md:block h-5 w-px bg-white/15;
+    }
+  }
+
+  .dx-spline {
+    @apply absolute max-sm:w-[200%] -inset-16 flex items-center justify-center;
+  }
+
+  .dx-bottom-layer {
+    @apply absolute -bottom-14 w-[200%] h-[450px] -left-8 ;
+  }
+}

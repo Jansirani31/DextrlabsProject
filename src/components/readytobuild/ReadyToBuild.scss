@@ -1,0 +1,35 @@
+section.ready-to-build {
+  @apply screen-width;
+
+  .container-box {
+    @apply relative z-0 bg-dl-primary-blue shadow-md overflow-clip hover:shadow-xl rounded-lg w-full h-[350px] md:h-[450px];
+
+    .gradient-border{
+      @apply w-full h-0.5 absolute top-0 opacity-80 bg-top-blue-gradient;
+    }
+
+    .card-container {
+      @apply relative w-full h-full flex flex-col p-6 3xl:p-9 items-center justify-center gap-4 sm:gap-9 max-md:py-24 max-sm:px-2;
+
+    .txt-container {
+      @apply flex flex-col gap-3 items-center text-center;
+
+      p {
+        @apply max-md:text-xs;
+      }
+    }
+
+    .body-txt {
+      @apply text-center max-w-lg mx-auto max-md:px-4;
+  }
+
+  .img {
+    @apply w-14;
+  }
+  }
+
+  .card-container::before {
+      @apply absolute top-0.5 h-20 w-1/2 bg-gradient-to-l from-[#042B8B]/10 via-[#042B8B]/40 to-[#042B8B]/10 blur-2xl z-10 content-[''];
+  }
+  }
+}

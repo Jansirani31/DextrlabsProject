@@ -1,0 +1,200 @@
+.dx-investors {
+  @apply screen-width;
+
+  .ds-chip {
+    @apply mb-0;
+  }
+
+  .dx-investors-container {
+    @apply w-full;
+
+    .dx-investors-titles {
+      @apply text-center;
+
+      .dx-investors-tag {
+        @apply inline-block px-4 py-1 rounded-full border border-white/10 text-white/70 bg-dl-primary-blue text-sm;
+      }
+
+      h2 {
+        @apply mt-6 select-none;
+      }
+
+      p {
+        @apply max-w-2xl mt-4 md:mt-6 mx-auto;
+      }
+    }
+
+    .dx-investor-logos-rail {
+      @apply mt-8 md:mt-16 rounded-3xl bg-dl-primary-blue border border-white/10  shadow-[inset_0px_0px_18.93px_0px_#FFFFFF0A] backdrop-blur-[68.13678741455078px];
+
+      .marquee {
+        display: flex;
+        width: max-content;
+        animation: marquee-x 38s linear infinite;
+      }
+
+      .marquee:hover {
+        animation-play-state: paused;
+      }
+
+      @keyframes marquee-x {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      .dx-investor-logos-rail-container {
+        @apply overflow-hidden rounded-3xl w-full md:w-9/12 mx-auto;
+        position: relative;
+        mask-image: linear-gradient(
+          to right,
+          #00000000,
+          #000000 10%,
+          #000000 90%,
+          #00000000
+        );
+        -webkit-mask-image: linear-gradient(
+          to right,
+          #00000000,
+          #000000 10%,
+          #000000 90%,
+          #00000000
+        );
+        mask-repeat: no-repeat;
+        mask-size: 100% 100%;
+
+        .logos-rail-item {
+          @apply py-2 md:py-4 gap-2 px-10 md:px-14 mr-4 rounded-2xl bg-[#1C1B2A] flex items-center justify-center text-white;
+
+          span {
+            @apply text-sm font-semibold whitespace-nowrap;
+          }
+        }
+      }
+    }
+
+    .dt-Stats-container {
+      @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6 mt-5 md:mt-10;
+
+      .dt-Stats-card {
+        @apply relative rounded-3xl h-fit p-1 bg-dl-brand-dark border border-white/5 overflow-hidden;
+
+        .dt-Stats-card-wrapper {
+          @apply relative p-6 w-full rounded-[21px] bg-dl-primary-blue overflow-clip;
+
+          .gradient-box {
+            @apply h-40 w-[450px] absolute -top-20 blur-sm -right-28 z-10 rotate-[23deg];
+            transition: transform 0.3s ease;
+
+            &.orange {
+              background: linear-gradient(
+                180deg,
+                #e85600 0%,
+                rgba(232, 86, 0, 0) 100%
+              );
+            }
+
+            &.lavender {
+              background: linear-gradient(
+                180deg,
+                #9377cd 0%,
+                rgba(147, 119, 205, 0) 100%
+              );
+            }
+
+            &.grayFade {
+              background: linear-gradient(
+                180deg,
+                #a8a8a8 0%,
+                rgba(168, 168, 168, 0) 100%
+              );
+            }
+          }
+        }
+
+        .dt-Stats-header {
+          @apply relative z-10 gap-2 flex-wrap flex items-center justify-between  text-white/60;
+
+          p {
+            @apply text-xs text-white;
+          }
+
+          .dt-Stats-icon-box {
+            @apply flex gap-2 items-center;
+
+            .icon {
+              @apply p-1 rounded-full border-2 backdrop-blur-sm flex justify-center items-center border-white/5;
+
+              img {
+                @apply shrink-0;
+              }
+            }
+          }
+        }
+
+        .dt-Stats-valueWrapper {
+          @apply relative z-10 mt-3 md:mt-6 flex items-end gap-4;
+
+          .dt-Stats-value {
+            @apply text-4xl md:text-6xl font-semibold;
+
+            &.orange {
+              background: linear-gradient(
+                90deg,
+                #e85600 0%,
+                rgba(232, 86, 0, 0.5) 100%
+              );
+              -webkit-background-clip: text;
+              background-clip: text;
+              -webkit-text-fill-color: transparent;
+              color: transparent;
+            }
+
+            &.lavender {
+              background: linear-gradient(
+                90deg,
+                #9897ff 0%,
+                rgba(152, 151, 255, 0.5) 100%
+              );
+              -webkit-background-clip: text;
+              background-clip: text;
+              -webkit-text-fill-color: transparent;
+              color: transparent;
+            }
+
+            &.grayFade {
+              background: linear-gradient(
+                90deg,
+                #a8a8a8 0%,
+                rgba(168, 168, 168, 0.6) 100%
+              );
+              -webkit-background-clip: text;
+              background-clip: text;
+              -webkit-text-fill-color: transparent;
+              color: transparent;
+            }
+          }
+
+          .dt-Stats-tail {
+            @apply text-white/70 text-sm md:text-xl mb-1;
+
+            &.grayFade-sub {
+              background: linear-gradient(
+                90deg,
+                #a8a8a8 0%,
+                rgba(168, 168, 168, 0.4) 100%
+              );
+              -webkit-background-clip: text;
+              background-clip: text;
+              -webkit-text-fill-color: transparent;
+              color: transparent;
+            }
+          }
+        }
+      }
+    }
+  }
+}

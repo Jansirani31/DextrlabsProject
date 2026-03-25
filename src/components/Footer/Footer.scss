@@ -1,0 +1,47 @@
+.footer-section{
+    @apply screen-width flex flex-col gap-12;
+
+    .footer-row{
+        @apply grid grid-cols-1 md:grid-cols-3 md:px-24 gap-10 mx-auto justify-items-center ;
+    }
+
+    .footer-col{
+        @apply w-full flex flex-col gap-6;
+
+        ul{
+            @apply flex flex-col gap-3;
+
+            li{
+                @apply text-sm cursor-pointer;
+            }
+        }
+    }
+
+    hr{
+        @apply w-full border-b border-white/10;
+    }
+
+    .media-section{
+        @apply w-full max-md:flex-col max-md:gap-7 flex justify-between items-start md:items-center;
+
+        .social-media-icons{
+            @apply flex gap-2;
+
+            .icon-circle{
+                @apply rounded-full border border-white/10 bg-dl-primary-blue p-2;
+            }
+
+            .social-icons{
+                @apply w-4;
+            }
+        }
+    }
+
+    .footer-icon{
+        @apply w-32;
+    }
+}
+
+.dx-footer-img{
+    @apply w-full mx-auto 3xl:max-w-screen-2xl;
+}

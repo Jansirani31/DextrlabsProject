@@ -1,0 +1,60 @@
+@import "./fonts.scss";
+@import "./variables.scss";
+@import "./pages.scss";
+@import "../components/components.scss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-dl-primary w-full h-full;
+  font-family: "Inter", sans-serif;
+}
+
+h1 {
+  @apply text-white text-4xl font-satoshi font-medium;
+}
+
+h2 {
+  @apply text-white text-4xl md:text-5xl 3xl:text-6xl;
+}
+
+p {
+  @apply text-[#A0A0B8] text-sm;
+}
+
+.dt-secondary-text {
+  @apply text-dl-primary-green font-medium;
+  font-family: "W95FA";
+}
+
+* {
+  @apply m-0 p-0 box-border;
+  scroll-padding-top: 50px;
+  scroll-behavior: smooth !important;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+  width: 0px;
+  background-color: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  display: none;
+  width: 0px;
+  background-color: #fff;
+}
+
+*::-webkit-scrollbar-track {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+@layer utilities {
+  .screen-width {
+    @apply px-3 sm:px-5 py-10 md:py-20 w-full mx-auto flex justify-center items-center max-w-screen-xl 3xl:max-w-screen-2xl;
+  }
+}
